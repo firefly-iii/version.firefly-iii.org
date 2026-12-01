@@ -30,28 +30,28 @@
     },
     "data": {
         "stable": {
-            "version": "v2.3.7",
-            "date": "2026-11-29",
+            "version": "v2.3.8",
+            "date": "2026-11-30",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.7",
+            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.8",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
         },
         "beta": {
-            "version": "v2.3.7",
-            "date": "2026-11-29",
+            "version": "v2.3.8",
+            "date": "2026-11-30",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.7",
+            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.8",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
         },
         "alpha": {
-            "version": "v2.3.7",
-            "date": "2026-11-29",
+            "version": "v2.3.8",
+            "date": "2026-11-30",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.7",
+            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.8",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
