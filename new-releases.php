@@ -33,7 +33,7 @@ $messages = [
     'data-importer' =>
         [
             "📢 A new version Firefly III Data Importer has been released. Version #version is out.\n\n#explanation#summaryCheck out the release notes and download. https://github.com/firefly-iii/data-importer/releases/#version #opensource #oss #newrelease #php #software #personalfinance #selfhosted",
-            "📢 Here we go, a version of the Firefly III Data Importer is out! Version #version can be downloaded right now.\n\n#explanation#summaryCheck out the release notes and download. https://github.com/firefly-iii/data-importer/releases/#version #opensource #oss #newrelease #php #software #personalfinance #selfhosted",
+            "📢 Here we go, a new version of the Firefly III Data Importer is out! Version #version can be downloaded right now.\n\n#explanation#summaryCheck out the release notes and download. https://github.com/firefly-iii/data-importer/releases/#version #opensource #oss #newrelease #php #software #personalfinance #selfhosted",
         ],
 ];
 
