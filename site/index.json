@@ -1,28 +1,28 @@
 {
     "firefly_iii": {
         "stable": {
-            "version": "v6.7.15",
-            "date": "2026-12-01",
+            "version": "v6.7.17",
+            "date": "2026-12-11",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/firefly-iii\/releases\/tag\/v6.7.15",
+            "link": "https:\/\/github.com\/firefly-iii\/firefly-iii\/releases\/tag\/v6.7.17",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
         },
         "beta": {
-            "version": "v6.7.15",
-            "date": "2026-12-01",
+            "version": "v6.7.17",
+            "date": "2026-12-11",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/firefly-iii\/releases\/tag\/v6.7.15",
+            "link": "https:\/\/github.com\/firefly-iii\/firefly-iii\/releases\/tag\/v6.7.17",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
         },
         "alpha": {
-            "version": "v6.7.15",
-            "date": "2026-12-01",
+            "version": "v6.7.17",
+            "date": "2026-12-11",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/firefly-iii\/releases\/tag\/v6.7.15",
+            "link": "https:\/\/github.com\/firefly-iii\/firefly-iii\/releases\/tag\/v6.7.17",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
@@ -30,28 +30,28 @@
     },
     "data": {
         "stable": {
-            "version": "v2.3.10",
-            "date": "2026-12-04",
+            "version": "v2.3.12",
+            "date": "2026-12-11",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.10",
+            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.12",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
         },
         "beta": {
-            "version": "v2.3.10",
-            "date": "2026-12-04",
+            "version": "v2.3.12",
+            "date": "2026-12-11",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.10",
+            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.12",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
         },
         "alpha": {
-            "version": "v2.3.10",
-            "date": "2026-12-04",
+            "version": "v2.3.12",
+            "date": "2026-12-11",
             "from_github": true,
-            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.10",
+            "link": "https:\/\/github.com\/firefly-iii\/data-importer\/releases\/tag\/v2.3.12",
             "is_stable": true,
             "is_beta": null,
             "is_alpha": null
